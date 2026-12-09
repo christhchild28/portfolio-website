@@ -86,6 +86,26 @@ a.shot:hover img{transform:scale(1.025)}
 .about p{font-size:clamp(17px,4.2vw,20px);font-weight:200;line-height:1.6;margin:0 0 20px}
 .about strong{font-weight:500}
 
+/* resume */
+.resume{max-width:760px;margin:0 auto;padding:8px 20px 56px;text-align:center}
+.resume-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+button.btn{cursor:pointer;-webkit-appearance:none;appearance:none}
+.ar.dl{margin-left:8px}
+.resume-body{text-align:left;margin-top:44px;padding-top:36px;border-top:1px dotted rgb(var(--fgc));font-size:16px;line-height:1.6}
+.rs-h{font-family:"Josefin Slab",serif;font-weight:400;font-size:clamp(21px,5.2vw,27px);letter-spacing:.03em;margin:0 0 12px}
+.rs-sum,.rs-blurb,.rs-line,.resume-body li{font-weight:300;margin:0 0 12px}
+.rs-sec{font:600 12px/1 "Josefin Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;margin:44px 0 22px;padding-bottom:12px;border-bottom:1px solid rgb(var(--linec))}
+.rs-job{margin:0 0 34px}
+.rs-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 18px}
+.rs-row strong{font-weight:600}
+.rs-role{margin-bottom:10px}.rs-role span:first-child{font-weight:500}
+.rs-row span:last-child{opacity:.65;white-space:nowrap}
+.rs-blurb{font-style:italic;opacity:.85}
+.resume-body ul{list-style:none;margin:0;padding:0}
+.resume-body li{position:relative;padding-left:20px}
+.resume-body li::before{content:"";position:absolute;left:2px;top:.82em;width:8px;height:1px;background:currentColor;opacity:.7}
+.rs-line strong{font-weight:600}
+
 /* contact */
 .contact{max-width:680px;margin:0 auto;padding:40px 20px 96px;text-align:center}
 .contact p{font-size:clamp(17px,4.2vw,20px);font-weight:200;margin:0 0 24px}
@@ -149,6 +169,35 @@ footer svg{height:22px;width:auto;display:block;color:rgb(var(--fgc))}
       <p>Today I work independently as a Media Intelligence Architect, using data, interactive design and strategy to build products that help people make sense of the world.</p>
       <p>Based in New York City.</p>
     </div>
+<div class="resume" id="resume">
+  <div class="resume-actions">
+    <button class="btn" id="resume-toggle" type="button" aria-expanded="false" aria-controls="resume-body">View resume</button>
+    <a class="btn solid" href="Christian_Theodore_Resume.pdf" download>Download PDF<svg class="ar dl" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M8 1v13M2.5 8.5 8 14l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
+  </div>
+  <div class="resume-body" id="resume-body" hidden>
+    <h3 class="rs-h">Senior Program Manager | Product Analytics</h3>
+    <p class="rs-sum">Product Analytics Program leader with 9 years of experience orchestrating complex, multi-team initiatives across consumer and B2B products. Led cross-functional delivery for Recruiter product features and coordinated launch readiness for AI-powered features. Track record of establishing operating cadence, managing dependencies across Product/Engineering/Data teams, driving predictable execution, and shipping customer-facing experiences at scale.</p>
+    <h4 class="rs-sec">Professional experience</h4>
+    <article class="rs-job"><div class="rs-row"><strong>Fovea</strong><span>New York, New York</span></div><div class="rs-row rs-role"><span>Founder</span><span>Jan 2026 – Present</span></div><p class="rs-blurb">I’m currently building a digital data journalism platform focused on building public media literacy, deconstructing rhetorical and epistemic manipulation through critical media analysis, and producing interactive data-driven news products that both delight and educate users.</p><ul><li>Defined a proprietary media analysis taxonomy system across five analytical dimensions (voice representation, missing perspectives, to identity portrayal, epistemic intent, outlet ownership/funding), designed for consistent, symmetrical application across content types and editorial contexts.</li><li>Author consolidated platform architecture, spanning UI, design system, analytical taxonomies and agent-driven deliberation council architecture for information verification. Currently implementing as a phased engineering roadmap.</li><li>Authored several independent interactive data journalism articles.</li></ul></article>
+    <article class="rs-job"><div class="rs-row"><strong>LinkedIn Corporation (LinkedIn)</strong><span>New York, New York</span></div><div class="rs-row rs-role"><span>Senior Program Manager, Scaled Insights (Linkedin Recruiter)</span><span>May 2022 – November 2025</span></div><p class="rs-blurb">Leading end-to-end program execution for LinkedIn’s flagship Recruiter product, orchestrating delivery across Product, Engineering, Data Science, and Analytics teams. Established operating mechanisms that improved predictability and readiness while coordinating complex dependencies for AI-powered features and foundational measurement systems.</p><ul><li>Orchestrated multi-team delivery for Recruiter product initiatives, coordinating across Engineering, Product Management, and Data Science and Marketing to drive aligned execution, milestone delivery, and integrated roadmaps across workstreams serving 45K+ users and powering $50M+ in product revenue.</li><li>Ran quarterly and continuous planning cycles, driving integrated roadmaps across workstreams; lead re-planning as priorities shifted and dependencies evolved, maintaining clarity on scope, timelines, and ownership through RACI-style frameworks and crisp stakeholder communication.</li><li>Established and maintained operating cadence through weekly program reviews, dependency forums, and release readiness checkpoints;</li><li>Drove launch excellence for AI-powered Hiring Assistant, coordinating cross-platform rollout and achieving 10% charter-to-paid conversion rate through structured launch readiness process.</li><li>Published and maintained program reporting and executive-facing communication: status, risks, tradeoffs, decisions needed, and mitigations; keeping teams aligned and unblocked while shaping multi-million-dollar ARR targets.</li><li>Led data pipeline unification project reducing reporting inaccuracies by 40% and establishing automated safeguards; partnered with Data Science to design scalable measurement frameworks and metric taxonomies enabling consistent product health assessment.</li></ul></article>
+    <article class="rs-job"><div class="rs-row"><strong>Altice USA (Altice)</strong><span>New York, New York</span></div><div class="rs-row rs-role"><span>Senior Data Analyst, Data Visualization</span><span>June 2019 – April 2022</span></div><p class="rs-blurb">Owned the full lifecycle of executive product analytics assets to directly influence growth, product adoption, and retention strategies for key business verticals. Leveraging BiqQuery SQL, Tableau, and Python.</p><ul><li>Owned product analytics for core business verticals, building measurement systems that informed growth, adoption, and retention strategies for executive stakeholders.</li><li>Delivered a flagship performance dashboard ahead of schedule for major product launch, influencing product adoption strategy and resulting in a 15% lift in post-charter conversions.</li><li>Designed multi-source insights system integrating behavioral data, user feedback, and support tickets-created real-time signal that product teams used to prioritize roadmap.</li><li>Handled high-priority requests for audience-segment set top box data to support media planning, targeted audience outreach and audience growth forecasting</li><li>Drove quantitative and qualitative data analysis to deliver actionable insights that drove marketing strategies and improved business performance, contributing to a 15% lift in local ad sales revenue.</li><li>Built guided troubleshooting dashboards that reduced service resolution time, directly improving customer experience metrics.</li></ul></article>
+    <article class="rs-job"><div class="rs-row"><strong>CitiCorp (Citi)</strong><span>New York, New York</span></div><div class="rs-row rs-role"><span>Global Consumer Banking Program Manager</span><span>Jul 2018 – June 2019</span></div><p class="rs-blurb">Led critical digital-first transformation initiatives, spearheading project lifecycle management, executive steering committees, and internal tooling to deliver performance analytics, investor reporting, and competitive insights that directly drove strategic decisions and digital adoption growth. Leveraging PPT, Oracle and SQL.</p><ul><li>Led Global Consumer Banking Digital Insights program, a strategic initiative within Citi's digital transformation, managed full lifecycle from scoping through executive delivery.</li><li>Delivered competitive benchmarking analysis that directly informed product strategy; insights contributed to 25% mobile adoption growth across LATAM and APAC markets.</li><li>Presented monthly performance scorecards to C-suite; recommendations influenced prioritization of digital product initiatives.</li><li>Drove internal tooling improvements that reduced analytics turnaround time, accelerating decision cycles for product teams.</li></ul></article>
+    <article class="rs-job"><div class="rs-row"><strong>Viant Inc (Time Inc)</strong><span>New York, New York</span></div><div class="rs-row rs-role"><span>Sales Engineer</span><span>Jan 2017 – June 2018</span></div><p class="rs-blurb">Provided strategic SME-level technical support to Sales Executives by developing and piloting cutting-edge attribution tools (Multi-Touch Attribution), segmentation reports, and foot-traffic dashboards that directly drove new client growth, high-value deal conversions, and established Viant as a leader in people-based marketing. Leveraging SQL and Tableau.</p><ul><li>Developed cross-channel attribution tools positioning Viant as a leader in people-based marketing.</li><li>Provided SME-level support to Sales Executives on strategic client deals.</li><li>Designed segmentation-driven service reports leading to 15% new client growth in three quarters.</li><li>Piloted foot-traffic dashboards using location data for 13 enterprise clients achieving 80% conversions within 3 months post-launch.</li><li>Rebuilt design and QA documentation, streamlining workflows for Product and Engineering.</li></ul></article>
+    <h4 class="rs-sec">Education</h4>
+    <div class="rs-job"><div class="rs-row"><strong>University of The West Indies</strong><span>St. Augustine, T&amp;T</span></div><p class="rs-line">MSc. Economics, (Econometrics)</p><p class="rs-line">Thesis: Measuring The Impact of Price Volatility on Global Energy Markets</p><p class="rs-line">BSc. Economics and International Relations</p></div>
+    <div class="rs-job"><div class="rs-row"><strong>The New School, Parsons School of Design</strong><span>New York, New York</span></div><p class="rs-line">MSc. Data Visualization (Incomplete)</p><p class="rs-line">Coursework completed: Data Structures, Data Visualization Information and Aesthetics, Advanced Statistics and Research Methodology, Typography.</p></div>
+    <h4 class="rs-sec">Recognitions</h4><p class="rs-line">Book Contributor: "Data Visualization Made Simple: Insights into Becoming More Visual; [Spring 2018], Routledge" Routledge • Pages 38-42: I was interviewed by NYU Professor, Kristen Sosulski, to share insights on the application of Data Visualization in a business context.</p>
+    <h4 class="rs-sec">Leadership and activities</h4>
+    <p class="rs-line"><strong>Communication:</strong> Regular presenter at cross-functional planning sessions with Directors and key product stakeholders</p>
+    <p class="rs-line"><strong>Leadership Philosophy:</strong> Championed inclusive hiring practices within Insights team; mentored two junior analysts into full-time roles.</p>
+    <h4 class="rs-sec">Skills and interests</h4>
+    <p class="rs-line"><strong>Technical Skills:</strong> SQL, Python, Git, Tableau, Problem Solving and Strategic Planning around complexity, Systems Thinking, Product Analytics Architecture, Event-Based Data Modeling, Metric Taxonomy Development, Data Quality Monitoring, Analytical Data Modeling, ETL Pipelines, Semantic Layer Design, Behavioral Usage Modeling</p>
+    <p class="rs-line"><strong>Program and Project Management:</strong> Cross-Functional Leadership, Multi-Team Coordination, Critical Path Planning, Dependency Management, Release Readiness and Quality Gates, Stakeholder Management, Strategic Planning, Risk Mitigation, OKR Frameworks, Risk Mitigation, Process Reengineering, Agile/Scrum Methodologies, Asana, Airtable, Google Suite, Jira/Confluence</p>
+    <p class="rs-line"><strong>Data and Design:</strong> Statistical Modeling, ETL, Experimental Design, Data Visualization, Wireframing Prototyping, Building Data Pipelines, QA</p>
+    <p class="rs-line"><strong>Language:</strong> English (Native), French (Working)</p>
+    <p class="rs-line"><strong>Interests:</strong> Personal Manufacturing (3D Printing), Pottery, Product Design, Winemaking, Fine art and Photography, AI Safety.</p>
+  </div>
+</div>
   </section>
 
   <section id="contact" aria-label="Contact">
@@ -331,6 +380,18 @@ var PROJECTS = [
     links.forEach(function(a){a.classList.toggle('active',a.dataset.s===cur)});
   }
   window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll);onScroll();
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById('resume-toggle'), body=document.getElementById('resume-body');
+  if(!b||!body)return;
+  b.addEventListener('click',function(){
+    var open=body.hasAttribute('hidden');
+    if(open){body.removeAttribute('hidden')}else{body.setAttribute('hidden','')}
+    b.setAttribute('aria-expanded',open?'true':'false');
+    b.textContent=open?'Hide resume':'View resume';
+  });
 })();
 </script>
 </body>
