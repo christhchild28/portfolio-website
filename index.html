@@ -347,7 +347,7 @@ var PROJECTS = [
       hasMouse=true;tx=(e.clientX/window.innerWidth-.5)*2;ty=-(e.clientY/window.innerHeight-.5)*2;
     },{passive:true});
     /* touch screens: no mouse, so use device tilt (when available) + a stronger idle sway, scroll depth and cloud drift */
-    var touch=window.matchMedia&&window.matchMedia('(hover: none)').matches, gain=touch?2.4:1, tilt=false, gx=0, gy=0;
+    var touch=window.matchMedia&&window.matchMedia('(hover: none)').matches, gain=touch?1.25:1, tilt=false, gx=0, gy=0;
     if(touch&&'DeviceOrientationEvent' in window){
       window.addEventListener('deviceorientation',function(e){
         if(e.gamma==null||e.beta==null)return;
@@ -363,7 +363,7 @@ var PROJECTS = [
       }
       mx+=(tx-mx)*.06;my+=(ty-my)*.06;
       var sc=Math.min(1,Math.max(0,window.scrollY/Math.max(1,heroEl.offsetHeight)));
-      gl.uniform2f(U.uM,mx*gain,my*gain);gl.uniform1f(U.uS,sc*(touch?2:1));gl.uniform1f(U.uT,t);gl.uniform1f(U.uR,touch?2.2:1);
+      gl.uniform2f(U.uM,mx*gain,my*gain);gl.uniform1f(U.uS,sc*(touch?1.25:1));gl.uniform1f(U.uT,t);gl.uniform1f(U.uR,touch?1.6:1);
       gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
       raf=requestAnimationFrame(frame);
     }
