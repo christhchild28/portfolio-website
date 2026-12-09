@@ -54,7 +54,7 @@ nav a:hover{border-bottom-color:rgb(var(--fgc))}
 .project p.desc{font-size:clamp(17px,4.2vw,20px);font-weight:200;line-height:1.5;margin:16px auto 0;max-width:640px}
 .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0 32px}
 .btn{display:inline-block;font:300 14px/14px "Josefin Sans",sans-serif;padding:12px 16px 10px;text-decoration:none;border:1px solid rgb(var(--fgc));background:rgb(var(--bgc));color:rgb(var(--fgc));transition:background .2s,color .2s}
-.ar{display:inline-block;margin-left:7px;vertical-align:-1px;flex:none}
+.ar{display:inline-block;margin-left:6px;vertical-align:-1px;flex:none;overflow:visible}
 .btn.solid{background:rgb(var(--fgc));color:rgb(var(--bgc))}
 .btn:hover{background:rgb(var(--fgc));color:rgb(var(--bgc))}
 .btn.solid:hover{background:rgb(var(--bgc));color:rgb(var(--fgc))}
@@ -157,9 +157,9 @@ footer svg{height:22px;width:auto;display:block;color:rgb(var(--fgc))}
       <p>Have a project, a pitch or a question?</p>
       <a class="mail" href="mailto:christianmtheodore@gmail.com?subject=Hello%20Christian">christianmtheodore@gmail.com</a>
       <div class="links">
-        <a class="btn" href="https://www.linkedin.com/in/christian-theodore/" target="_blank" rel="noopener">LinkedIn<svg class="ar" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></a>
-        <a class="btn" href="https://github.com/christhchild28/" target="_blank" rel="noopener">GitHub<svg class="ar" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></a>
-        <a class="btn" href="https://substack.com/@christiantheodore1" target="_blank" rel="noopener">Substack<svg class="ar" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></a>
+        <a class="btn" href="https://www.linkedin.com/in/christian-theodore/" target="_blank" rel="noopener">LinkedIn<svg class="ar" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M1 15 14.5 1.5M7.5 1.5H14.5V8.5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
+        <a class="btn" href="https://github.com/christhchild28/" target="_blank" rel="noopener">GitHub<svg class="ar" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M1 15 14.5 1.5M7.5 1.5H14.5V8.5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
+        <a class="btn" href="https://substack.com/@christiantheodore1" target="_blank" rel="noopener">Substack<svg class="ar" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M1 15 14.5 1.5M7.5 1.5H14.5V8.5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
       </div>
     </div>
   </section>
@@ -211,7 +211,7 @@ var PROJECTS = [
     else {var hs=[34,52,70,88,62,46,76,58,40];art='<div class="art-cal" role="img" aria-label="Glass columns and a moon"><u></u>'+hs.map(function(h){return '<b style="height:'+h+'%"></b>'}).join('')+'</div>';}
     var shot=live?'<a class="shot" style="'+shotStyle+'" href="'+p.url+'" target="_blank" rel="noopener" aria-label="Open '+esc(p.title)+'">'+art+'</a>'
                  :'<div class="shot" style="'+shotStyle+'">'+art+'<span class="soon">Coming soon</span></div>';
-    var btn=live?'<a class="btn solid" href="'+p.url+'" target="_blank" rel="noopener">Visit Website<svg class="ar" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></a>'
+    var btn=live?'<a class="btn solid" href="'+p.url+'" target="_blank" rel="noopener">Visit Website<svg class="ar" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false"><path d="M1 15 14.5 1.5M7.5 1.5H14.5V8.5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>'
                 :'<span class="btn off" aria-disabled="true">Coming soon</span>';
     var el=document.createElement('article');
     el.className='project rv';
