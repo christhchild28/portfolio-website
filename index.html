@@ -208,12 +208,12 @@ var PROJECTS = [
   var hd=document.getElementById('top'), links=document.querySelectorAll('nav a');
   var secs=['work','about','contact'].map(function(id){return document.getElementById(id)});
   /* page fades from white to black as the About section arrives */
-  var aboutEl=document.getElementById('about'), root_=document.documentElement, tc=document.querySelector('meta[name=theme-color]');
+  var lastProj=root.lastElementChild, root_=document.documentElement, tc=document.querySelector('meta[name=theme-color]');
   var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches, lastP=-1;
   function mix(a,b,p){return Math.round(a+(b-a)*p)}
   function fade(){
-    var vh=window.innerHeight, top=aboutEl.getBoundingClientRect().top;
-    var s=vh*0.9, e=vh*0.4, p=Math.min(1,Math.max(0,(s-top)/(s-e)));
+    var vh=window.innerHeight, top=lastProj.getBoundingClientRect().bottom;
+    var s=vh*0.5, e=vh*0.1, p=Math.min(1,Math.max(0,(s-top)/(s-e)));
     p=p*p*(3-2*p); if(still)p=p>.5?1:0;
     if(Math.abs(p-lastP)<.002)return; lastP=p;
     var bg=mix(255,0,p), fg=mix(0,255,p), ln=mix(227,58,p), pn=mix(250,18,p);
